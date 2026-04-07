@@ -1,8 +1,10 @@
 As of v1.31.0, you can use either your own ollama or other local AI providers such as LM Studio.  
-**NOTE**: if using this feature, model downloads are only supported if you are using ollama.   
+Using other providers like LM Studio will allow you to access more models and features that Ollama does not support.  
 You can also use this feature to run ollama/lm-studio on the same host as your nomad server.  
 
-If you try to use llama.cpp, note that Nomad will try to load 2 models at once which are the LLM you use for chatting and the embedding model (nomic-embed-text-v1.5). Embedding models require additional flags to be passed to llama.cpp. It is much easier to use LM Studio.
+**NOTE**: if using this feature, model downloads are only supported if you are using Ollama.   
+
+If you try to use llama.cpp, be aware that Nomad will try to load 2 models at once which are the LLM you use for chatting and the embedding model (nomic-embed-text-v1.5). Embedding models require additional flags to be passed to llama.cpp. So llama.cpp may require additional software or settings to get working well.
 
 ### Required  steps for non-ollama hosts:
 1. you must download model nomic-embed-text-v1.5. For LM-Studio use https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF
