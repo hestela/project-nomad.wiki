@@ -22,5 +22,9 @@ If you try to use llama.cpp, note that Nomad will try to load 2 models at once w
 5. If it works, then you can run `sudo docker stop nomad_ollama` to stop the existing ollama install.
 
 
-
-
+### Switching back to the nomad managed ollama
+1. Go to AI Assistant in the settings page (ie nomad-server/settings/models) 
+2. find "Remote Ollama/OpenAI API URL"
+3. click clear
+4. go to apps under settings
+5. click Start or Install next to AI Assistant
