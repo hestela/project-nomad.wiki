@@ -1,5 +1,5 @@
 # Non-Nvidia GPUs
-Project Nomad's managed ollama installation only supports Nvidia GPUs.
+Project Nomad's managed ollama installation only supports Nvidia GPUs.  
 However, using the remote ollama feature, you can bring your own Ollama, LM-Studio or similar OpenAI compatible provider to use other GPUs.
 Ollama has support for:
 - AMD through ROCm or Vulkan
